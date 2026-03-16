@@ -1,0 +1,86 @@
+/* Page layout */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 40px;
+    background-color: #f5f7fb;
+}
+
+/* Headings */
+h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Navigation links */
+a {
+    text-decoration: none;
+    color: #0077cc;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Table styling */
+table {
+    width: 90%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+}
+
+/* Table headers */
+th {
+    background-color: #0077cc;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+/* Table cells */
+td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Alternate row color */
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Hover effect */
+tr:hover {
+    background-color: #e8f2ff;
+}
+
+/* Summary section */
+#summary {
+    margin-top: 20px;
+    color: #222;
+}
+
+/* Button styling */
+button {
+    margin-top: 15px;
+    padding: 10px 18px;
+    border: none;
+    background-color: #28a745;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+/* Input fields for edit-plan page */
+input {
+    width: 60px;
+    padding: 6px;
+    text-align: center;
+}
